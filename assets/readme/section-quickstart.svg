@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="140" viewBox="0 0 1200 140"
+     role="img" aria-labelledby="t d">
+  <title id="t">快速开始</title>
+  <desc id="d">三条命令拉起全套：克隆两个仓库，配置环境变量，Docker Compose 启动 nginx、server 与 pgvector。</desc>
+  <rect width="1200" height="140" rx="22" fill="#0b0d10"/>
+
+  <!-- 终端窗 -->
+  <g transform="translate(56 24)">
+    <rect width="1088" height="92" rx="12" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
+    <!-- 窗口点 -->
+    <circle cx="24" cy="20" r="5" fill="#3d434d"/>
+    <circle cx="42" cy="20" r="5" fill="#3d434d"/>
+    <circle cx="60" cy="20" r="5" fill="#3d434d"/>
+    <text x="84" y="25" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#586069">bash</text>
+    <line x1="20" y1="36" x2="1068" y2="36" stroke="#1a1d22" stroke-width="1"/>
+
+    <g font-family="ui-monospace,Menlo,monospace" font-size="17">
+      <text x="24" y="60"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> git clone https://github.com/gewu-platform/gewu &amp;&amp; git clone https://github.com/gewu-platform/gewu-web</tspan></text>
+      <text x="24" y="82"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> cd gewu &amp;&amp; docker compose up -d      </tspan><tspan fill="#586069"># nginx + server + pgvector 一键拉起</tspan></text>
+    </g>
+  </g>
+</svg>
