@@ -2,63 +2,60 @@
      width="1200" height="320" viewBox="0 0 1200 320"
      role="img" aria-labelledby="t d">
   <title id="t">能力全景</title>
-  <desc id="d">六大能力域卡片矩阵：Agent 编排、RAG 知识库、Prompt 管理、对话、可观测、模型配置中心，每张卡带关键指标。</desc>
-  <rect width="1200" height="320" rx="22" fill="#0b0d10"/>
+  <desc id="d">六大能力域卡片矩阵：Agent 编排、RAG 知识库、Prompt 管理、流式对话、可观测、模型配置中心，每张卡带关键指标。</desc>
+  <rect width="1200" height="320" rx="22" fill="#ffffff"/>
 
-  <!-- 卡片 3×2 矩阵（4 列间距 12，卡宽 352，卡高 130） -->
-  <!-- 行 1 -->
   <g transform="translate(56 26)">
-    <rect width="352" height="130" rx="14" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-    <circle cx="28" cy="28" r="5" fill="#5b9dff"/>
-    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#f5f7fa">Agent 编排</text>
-    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">lc4j function-calling 循环</text>
-    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">挂起式审批网关（human-in-the-loop）</text>
-    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">3 预置模板 · 同一 SSE 续跑</text>
+    <rect width="352" height="130" rx="14" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#2f6bdb"/>
+    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#1e3a5f">Agent 编排</text>
+    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">lc4j function-calling 循环</text>
+    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">挂起式审批网关（human-in-the-loop）</text>
+    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#8494a7">3 预置模板 · 同一 SSE 续跑</text>
   </g>
 
   <g transform="translate(424 26)">
-    <rect width="352" height="130" rx="14" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-    <circle cx="28" cy="28" r="5" fill="#3fb950"/>
-    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#f5f7fa">RAG 知识库</text>
-    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">md/txt/pdf/docx 异步索引</text>
-    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">pgvector 余弦检索 · Agent 级绑定</text>
-    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">检索测试台 · 相似度可视化</text>
+    <rect width="352" height="130" rx="14" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#1a7f37"/>
+    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#1e3a5f">RAG 知识库</text>
+    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">md/txt/pdf/docx 异步索引</text>
+    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">pgvector 余弦检索 · Agent 级绑定</text>
+    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#8494a7">检索测试台 · 相似度可视化</text>
   </g>
 
   <g transform="translate(792 26)">
-    <rect width="352" height="130" rx="14" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-    <circle cx="28" cy="28" r="5" fill="#d29922"/>
-    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#f5f7fa">Prompt 版本制</text>
-    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">模板自增版本 · 变量提取</text>
-    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">渲染执行 · 一键回退</text>
-    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">版本链可追溯</text>
+    <rect width="352" height="130" rx="14" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#9a6700"/>
+    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#1e3a5f">Prompt 版本制</text>
+    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">模板自增版本 · 变量提取</text>
+    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">渲染执行 · 一键回退</text>
+    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#8494a7">版本链可追溯</text>
   </g>
 
-  <!-- 行 2 -->
   <g transform="translate(56 172)">
-    <rect width="352" height="130" rx="14" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-    <circle cx="28" cy="28" r="5" fill="#5b9dff"/>
-    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#f5f7fa">流式对话</text>
-    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">逐 token 真 SSE · Markdown 渲染</text>
-    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">多轮会话 · token 统计落库</text>
-    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">27 chat 端点</text>
+    <rect width="352" height="130" rx="14" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#2f6bdb"/>
+    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#1e3a5f">流式对话</text>
+    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">逐 token 真 SSE · Markdown 渲染</text>
+    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">多轮会话 · token 统计落库</text>
+    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#8494a7">27 chat 端点</text>
   </g>
 
   <g transform="translate(424 172)">
-    <rect width="352" height="130" rx="14" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-    <circle cx="28" cy="28" r="5" fill="#a371f7"/>
-    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#f5f7fa">可观测与配额</text>
-    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">全链路调用埋点 · 24h 分布</text>
-    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">用量三视图 · 用户级每日配额</text>
-    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">llm_call_log 全量留痕</text>
+    <rect width="352" height="130" rx="14" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#8250df"/>
+    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#1e3a5f">可观测与配额</text>
+    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">全链路调用埋点 · 24h 分布</text>
+    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">用量三视图 · 用户级每日配额</text>
+    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#8494a7">llm_call_log 全量留痕</text>
   </g>
 
   <g transform="translate(792 172)">
-    <rect width="352" height="130" rx="14" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-    <circle cx="28" cy="28" r="5" fill="#f85149"/>
-    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#f5f7fa">模型配置中心</text>
-    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">chat/embedding 双类型 Provider</text>
-    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#8b949e">密钥加密存储 · 保存即生效</text>
-    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">连通性测试 · OpenAI 兼容</text>
+    <rect width="352" height="130" rx="14" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#cf222e"/>
+    <text x="46" y="34" font-family="-apple-system,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#1e3a5f">模型配置中心</text>
+    <text x="24" y="66" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">chat/embedding 双类型 Provider</text>
+    <text x="24" y="90" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" fill="#64748b">密钥加密存储 · 保存即生效</text>
+    <text x="24" y="114" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#8494a7">连通性测试 · OpenAI 兼容</text>
   </g>
 </svg>
