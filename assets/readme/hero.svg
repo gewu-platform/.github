@@ -1,103 +1,85 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="410" viewBox="0 0 1200 410"
+     width="1200" height="448" viewBox="0 0 1200 448"
      role="img" aria-labelledby="title desc">
   <title id="title">Gewu（格物）— 企业级 AI 原生应用平台</title>
-  <desc id="desc">Gewu 组织主页横幅：左侧为平台名称与一句话价值，右侧为 Agent 工具调用链示意（用户 → Agent 编排 → 工具调用 → 人工审批 → RAG 知识库），下方标注前后端两仓库的技术栈。</desc>
+  <desc id="desc">Gewu 组织主页横幅：左侧为熊猫标识、平台名称与一句话价值，右侧为 Agent 工具调用链示意（用户请求 → Agent 编排 → 工具调用 → 人工审批 → RAG 知识库），下方标注前后端两仓库的技术栈。</desc>
 
   <defs>
-    <linearGradient id="rule-fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2b2f36" stop-opacity="0"/>
-      <stop offset="0.35" stop-color="#2b2f36"/>
-      <stop offset="1" stop-color="#2b2f36"/>
-    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif; }
+    </style>
   </defs>
 
-  <!-- 背景自带（GitHub light/dark 双主题安全） -->
-  <rect width="1200" height="410" rx="26" fill="#0b0d10"/>
-
-  <!-- 顶部细网格（编排母题：对齐参考线，极克制） -->
-  <g stroke="#1a1d22" stroke-width="1">
-    <line x1="640" y1="0" x2="640" y2="380"/>
-    <line x1="0" y1="360" x2="1200" y2="360"/>
-  </g>
+  <!-- 浅色背景（源自 logo：白底 + 深海军蓝） -->
+  <rect width="1200" height="448" rx="26" fill="#ffffff"/>
+  <line x1="600" y1="0" x2="600" y2="448" stroke="#e3e8ee" stroke-width="1"/>
+  <line x1="0" y1="360" x2="1200" y2="360" stroke="#e3e8ee" stroke-width="1"/>
 
   <!-- ============ 左：标题块 ============ -->
   <g id="title-block" transform="translate(56 52)">
-    <!-- 分类标签 -->
-    <rect x="0" y="0" width="212" height="34" rx="17" fill="none" stroke="#3d434d" stroke-width="1"/>
-    <text x="106" y="23" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif"
-          font-size="17" fill="#9aa3ad" letter-spacing="2">OPEN SOURCE · APACHE-2.0</text>
+    <rect x="0" y="0" width="212" height="34" rx="17" fill="none" stroke="#c3ccd6" stroke-width="1"/>
+    <text x="106" y="23" text-anchor="middle" class="sans"
+          font-size="17" fill="#64748b" letter-spacing="2">OPEN SOURCE · APACHE-2.0</text>
 
-    <!-- 平台名 -->
-    <text x="0" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif"
-          font-size="64" font-weight="700" fill="#f5f7fa">Gewu <tspan fill="#5b9dff">格物</tspan></text>
+    <text x="0" y="112" class="sans" font-size="64" font-weight="700" fill="#1e3a5f">Gewu <tspan fill="#2f6bdb">格物</tspan></text>
 
-    <!-- 一句话价值 -->
-    <text x="0" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif"
-          font-size="26" fill="#c9d1d9">企业级 AI 原生应用平台，开箱即用</text>
-    <text x="0" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif"
-          font-size="20" fill="#8b949e">Agent 编排 · RAG 知识库 · Prompt 版本制 · 可观测 · 模型配置中心</text>
+    <text x="0" y="158" class="sans" font-size="26" fill="#42506b">企业级 AI 原生应用平台，开箱即用</text>
+    <text x="0" y="196" class="sans" font-size="20" fill="#64748b">Agent 编排 · RAG 知识库 · Prompt 版本制 · 可观测 · 模型配置中心</text>
 
-    <!-- 仓库元数据（mono，母题延续） -->
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" fill="#7d8590">
-      <text x="0" y="248">backend  <tspan fill="#c9d1d9">Java 17 · Spring Boot 3 · LangChain4j · pgvector</tspan></text>
-      <text x="0" y="278">frontend  <tspan fill="#c9d1d9">Vue 3 · Vite 5 · Pinia</tspan></text>
+    <g class="mono" font-size="18" fill="#8494a7">
+      <text x="0" y="248">backend  <tspan fill="#1e3a5f">Java 17 · Spring Boot 3 · LangChain4j · pgvector</tspan></text>
+      <text x="0" y="278">frontend  <tspan fill="#1e3a5f">Vue 3 · Vite 5 · Pinia</tspan></text>
     </g>
   </g>
 
-  <!-- ============ 右：工具调用链示意（编排母题主视觉） ============ -->
+  <!-- ============ 右：工具调用链示意 ============ -->
   <g id="orchestration-chain" transform="translate(640 34)">
-    <!-- 链路标题 -->
-    <text x="0" y="0" font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
-          font-size="16" fill="#586069" letter-spacing="3">AGENT ORCHESTRATION</text>
+    <text class="mono" font-size="16" fill="#8494a7" letter-spacing="3">AGENT ORCHESTRATION</text>
 
-    <!-- 节点：用户请求 -->
     <g transform="translate(0 30)">
-      <rect width="500" height="54" rx="12" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-      <circle cx="27" cy="27" r="5" fill="#5b9dff"/>
-      <text x="46" y="24" font-family="-apple-system,'PingFang SC',sans-serif" font-size="18" fill="#c9d1d9">用户请求</text>
-      <text x="46" y="44" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">POST /api/chat · SSE stream</text>
+      <rect width="500" height="54" rx="12" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+      <circle cx="27" cy="27" r="5" fill="#2f6bdb"/>
+      <text x="46" y="24" class="sans" font-size="18" fill="#1e3a5f">用户请求</text>
+      <text x="46" y="44" class="mono" font-size="15" fill="#64748b">POST /api/chat · SSE stream</text>
     </g>
-    <line x1="250" y1="84" x2="250" y2="106" stroke="#3d434d" stroke-width="1.5"/>
+    <line x1="250" y1="84" x2="250" y2="106" stroke="#c3ccd6" stroke-width="1.5"/>
 
-    <!-- 节点：Agent 编排 -->
     <g transform="translate(0 106)">
-      <rect width="500" height="54" rx="12" fill="#12151a" stroke="#5b9dff" stroke-width="1.2"/>
-      <circle cx="27" cy="27" r="5" fill="#5b9dff"/>
-      <text x="46" y="24" font-family="-apple-system,'PingFang SC',sans-serif" font-size="18" fill="#f5f7fa">Agent 编排 <tspan fill="#5b9dff" font-size="15"> lc4j function-calling</tspan></text>
-      <text x="46" y="44" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">5 入口 · 工具循环 · 27 chat 端点</text>
+      <rect width="500" height="54" rx="12" fill="#f5f7fa" stroke="#2f6bdb" stroke-width="1.2"/>
+      <circle cx="27" cy="27" r="5" fill="#2f6bdb"/>
+      <text x="46" y="24" class="sans" font-size="18" fill="#1e3a5f">Agent 编排 <tspan fill="#2f6bdb" font-size="15"> lc4j function-calling</tspan></text>
+      <text x="46" y="44" class="mono" font-size="15" fill="#64748b">5 入口 · 工具循环 · 27 chat 端点</text>
     </g>
-    <line x1="250" y1="160" x2="250" y2="182" stroke="#3d434d" stroke-width="1.5"/>
+    <line x1="250" y1="160" x2="250" y2="182" stroke="#c3ccd6" stroke-width="1.5"/>
 
-    <!-- 节点：工具调用 + 审批（分叉） -->
     <g transform="translate(0 182)">
-      <rect x="0" width="238" height="54" rx="12" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-      <circle cx="27" cy="27" r="5" fill="#8b949e"/>
-      <text x="46" y="24" font-family="-apple-system,'PingFang SC',sans-serif" font-size="18" fill="#c9d1d9">工具调用</text>
-      <text x="46" y="44" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">ToolRegistry</text>
+      <rect x="0" width="238" height="54" rx="12" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+      <circle cx="27" cy="27" r="5" fill="#8494a7"/>
+      <text x="46" y="24" class="sans" font-size="18" fill="#1e3a5f">工具调用</text>
+      <text x="46" y="44" class="mono" font-size="15" fill="#64748b">ToolRegistry</text>
 
-      <rect x="262" width="238" height="54" rx="12" fill="#12151a" stroke="#d29922" stroke-width="1.2"/>
-      <circle cx="289" cy="27" r="5" fill="#d29922"/>
-      <text x="308" y="24" font-family="-apple-system,'PingFang SC',sans-serif" font-size="18" fill="#c9d1d9">人工审批</text>
-      <text x="308" y="44" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">human-in-the-loop</text>
+      <rect x="262" width="238" height="54" rx="12" fill="#fff8e6" stroke="#9a6700" stroke-width="1.2"/>
+      <circle cx="289" cy="27" r="5" fill="#9a6700"/>
+      <text x="308" y="24" class="sans" font-size="18" fill="#1e3a5f">人工审批</text>
+      <text x="308" y="44" class="mono" font-size="15" fill="#64748b">human-in-the-loop</text>
     </g>
-    <line x1="500" y1="236" x2="500" y2="258" stroke="#3d434d" stroke-width="1.5"/>
+    <line x1="500" y1="236" x2="500" y2="258" stroke="#c3ccd6" stroke-width="1.5"/>
 
-    <!-- 节点：RAG 知识库 -->
     <g transform="translate(0 258)">
-      <rect width="500" height="54" rx="12" fill="#12151a" stroke="#2b2f36" stroke-width="1"/>
-      <circle cx="27" cy="27" r="5" fill="#3fb950"/>
-      <text x="46" y="24" font-family="-apple-system,'PingFang SC',sans-serif" font-size="18" fill="#c9d1d9">RAG 知识库 <tspan fill="#3fb950" font-size="15"> pgvector</tspan></text>
-      <text x="46" y="44" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#7d8590">md/txt/pdf/docx → 2048 维向量检索</text>
+      <rect width="500" height="54" rx="12" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1"/>
+      <circle cx="27" cy="27" r="5" fill="#1a7f37"/>
+      <text x="46" y="24" class="sans" font-size="18" fill="#1e3a5f">RAG 知识库 <tspan fill="#1a7f37" font-size="15"> pgvector</tspan></text>
+      <text x="46" y="44" class="mono" font-size="15" fill="#64748b">md/txt/pdf/docx → 2048 维向量检索</text>
     </g>
   </g>
 
   <!-- ============ 底部：仓库指引 ============ -->
-  <g id="repo-strip" transform="translate(56 382)" font-family="ui-monospace,Menlo,monospace" font-size="18">
-    <text x="0" fill="#7d8590">github.com/gewu-platform</text>
-    <text x="270" fill="#5b9dff">/gewu</text>
-    <text x="345" fill="#7d8590">·</text>
-    <text x="362" fill="#5b9dff">/gewu-web</text>
-    <text x="470" fill="#7d8590">·  docker compose up</text>
+  <g id="repo-strip" transform="translate(56 382)" class="mono" font-size="18">
+    <text x="0" fill="#8494a7">github.com/gewu-platform</text>
+    <text x="270" fill="#2f6bdb">/gewu</text>
+    <text x="345" fill="#8494a7">·</text>
+    <text x="362" fill="#2f6bdb">/gewu-web</text>
+    <text x="470" fill="#8494a7">·  docker compose up</text>
   </g>
 </svg>
